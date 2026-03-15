@@ -1,0 +1,763 @@
+{
+  "data": {
+    "getGameDetailedAnalysis": {
+      "game": {
+        "_id": "69b5915299910d24c80c53a3",
+        "players": [
+          {
+            "userId": "688125ec1813fb92114be210",
+            "rating": 1100,
+            "statikCoins": 7671,
+            "status": "ACCEPTED",
+            "timeLeft": null,
+            "playerGameStatus": null,
+            "__typename": "Player"
+          },
+          {
+            "userId": "686630a7d4fca44d79602329",
+            "rating": 1081,
+            "statikCoins": 110,
+            "status": "ACCEPTED",
+            "timeLeft": null,
+            "playerGameStatus": null,
+            "__typename": "Player"
+          }
+        ],
+        "gameStatus": "ENDED",
+        "gameMode": "ONLINE_SEARCH",
+        "gameCategory": "BLITZ",
+        "rematchRequestedBy": null,
+        "gameType": "DMAS",
+        "gameMechanics": "STANDARD",
+        "createdBy": "688125ec1813fb92114be210",
+        "config": {
+          "timeLimit": 60,
+          "numPlayers": 2,
+          "isRated": true,
+          "maxTimePerQuestion": null,
+          "categorySpecificConfig": {
+            "category": "BLITZ",
+            "blitz": {
+              "timeLimit": 60,
+              "__typename": "DefaultGameConfig"
+            },
+            "classical": null,
+            "memory": null,
+            "puzzle": null,
+            "__typename": "GameCategorySpecificConfig"
+          },
+          "gameTypeSpecificConfig": {
+            "type": "DMAS",
+            "__typename": "GameTypeSpecificConfig"
+          },
+          "modeSpecificConfig": {
+            "mode": "ONLINE_SEARCH",
+            "onlineChallenge": null,
+            "onlineSearch": {
+              "numPlayers": 2,
+              "__typename": "DefaultGameModeConfig"
+            },
+            "groupPlay": null,
+            "practice": null,
+            "playViaLink": null,
+            "asyncChallenge": null,
+            "__typename": "GameModeSpecificConfig"
+          },
+          "mechanicsSpecificConfig": {
+            "mechanics": "STANDARD",
+            "timeBank": null,
+            "__typename": "MechanicsSpecificConfig"
+          },
+          "__typename": "GameConfig"
+        },
+        "minifiedQuestions": [
+          "[2 × 5]__MULT_1,1$$688125ec1813fb92114be210_1589$$686630a7d4fca44d79602329_5577",
+          "[1 × 4]__MULT_1,1$$688125ec1813fb92114be210_1053$$686630a7d4fca44d79602329_1728",
+          "[20 - 4 - 5]__ADDSUB_2,1,1$$688125ec1813fb92114be210_2507$$686630a7d4fca44d79602329_2302",
+          "[31 - 5 + 4]__ADDSUB_2,1,1$$688125ec1813fb92114be210_4114$$686630a7d4fca44d79602329_4611",
+          "[5 + 12 + 3]__ADD_2,1,1$$688125ec1813fb92114be210_5575$$686630a7d4fca44d79602329_9883",
+          "[6 × 5]__MULT_1,1$$688125ec1813fb92114be210_1584$$686630a7d4fca44d79602329_1554",
+          "[6 + 5 + 33]__ADD_2,1,1$$688125ec1813fb92114be210_4097$$686630a7d4fca44d79602329_4074",
+          "[20 ÷ 5]__DIV_2,1$$688125ec1813fb92114be210_1772$$686630a7d4fca44d79602329_1420",
+          "[5 + 4 + 23]__ADD_2,1,1$$688125ec1813fb92114be210_3174$$686630a7d4fca44d79602329_12123",
+          "[33 + 3 + 3]__ADD_2,1,1$$688125ec1813fb92114be210_1978$$686630a7d4fca44d79602329_1999",
+          "[6 + 20 + 3]__ADD_2,1,1$$688125ec1813fb92114be210_3476$$686630a7d4fca44d79602329_2697",
+          "[33 + 55]__ADD_2,2$$688125ec1813fb92114be210_1990$$686630a7d4fca44d79602329_3886",
+          "[45 + 63]__ADD_2,2$$688125ec1813fb92114be210_2733$$686630a7d4fca44d79602329_5823",
+          "[6 × 8]__MULT_1,1$$688125ec1813fb92114be210_1158",
+          "[43 + 46]__ADD_2,2$$688125ec1813fb92114be210_2522",
+          "[5 × 6]__MULT_1,1$$688125ec1813fb92114be210_1199",
+          "[21 ÷ 7]__DIV_2,1$$688125ec1813fb92114be210_1151",
+          "[5 × 8]__MULT_1,1$$688125ec1813fb92114be210_1054",
+          "[64 ÷ 8]__DIV_2,1$$688125ec1813fb92114be210_4242",
+          "[3 × 8]__MULT_1,1$$688125ec1813fb92114be210_1214",
+          "[7 × 6]__MULT_1,1$$688125ec1813fb92114be210_5230",
+          "[66 - 35 + 35]__ADDSUB_2,2,2"
+        ],
+        "encryptedQuestions": null,
+        "leaderBoard": [
+          {
+            "userId": "688125ec1813fb92114be210",
+            "correct": 21,
+            "incorrect": 0,
+            "incorrectAttempts": null,
+            "totalPoints": 84,
+            "ratingChange": 8,
+            "statikCoinsEarned": 20,
+            "earnedXPInfo": {
+              "xpEarned": 20,
+              "xpBoosterInfo": {
+                "multiplier": 2,
+                "__typename": "XPBoosterConfig"
+              },
+              "__typename": "EarnedXPInfo"
+            },
+            "rank": 1,
+            "__typename": "LeaderBoardEntry"
+          },
+          {
+            "userId": "686630a7d4fca44d79602329",
+            "correct": 13,
+            "incorrect": 0,
+            "incorrectAttempts": null,
+            "totalPoints": 52,
+            "ratingChange": -8,
+            "statikCoinsEarned": 10,
+            "earnedXPInfo": {
+              "xpEarned": 10,
+              "xpBoosterInfo": {
+                "multiplier": 2,
+                "__typename": "XPBoosterConfig"
+              },
+              "__typename": "EarnedXPInfo"
+            },
+            "rank": 2,
+            "__typename": "LeaderBoardEntry"
+          }
+        ],
+        "startTime": "2026-03-14T16:48:23.608Z",
+        "endTime": "2026-03-14T16:49:23.608Z",
+        "seriesId": null,
+        "showdownId": null,
+        "showdownGameConfig": null,
+        "additional": {
+          "currentQuestionId": "69b5915299910d24c80c53a3_0",
+          "modeSpecificAdditionalInfo": null,
+          "roomCodeTTL": null,
+          "__typename": "GameAdditional"
+        },
+        "roomCode": null,
+        "createdAt": "2026-03-14T16:48:18.608Z",
+        "__typename": "Game"
+      },
+      "questions": [
+        {
+          "question": {
+            "presetIdentifier": "MULT_1,1",
+            "expression": [
+              "2",
+              "×",
+              "5"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 1589,
+              "presetAvgTime": 2521.145363408523,
+              "presetBestTime": 102,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 5577,
+              "presetAvgTime": 1289.6666666666667,
+              "presetBestTime": 824,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 1994.7314462747108,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "MULT_1,1",
+            "expression": [
+              "1",
+              "×",
+              "4"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 1728,
+              "presetAvgTime": 1289.6666666666667,
+              "presetBestTime": 824,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 1053,
+              "presetAvgTime": 2521.145363408523,
+              "presetBestTime": 102,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 1994.7314462747108,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "ADDSUB_2,1,1",
+            "expression": [
+              "20",
+              "-",
+              "4",
+              "-",
+              "5"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 2507,
+              "presetAvgTime": 3488.892255892256,
+              "presetBestTime": 77,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 2302,
+              "presetAvgTime": 2140.8,
+              "presetBestTime": 1380,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 3832.5926847231985,
+          "globalBestTime": 2,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "ADDSUB_2,1,1",
+            "expression": [
+              "31",
+              "-",
+              "5",
+              "+",
+              "4"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 4114,
+              "presetAvgTime": 3488.892255892256,
+              "presetBestTime": 77,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 4611,
+              "presetAvgTime": 2140.8,
+              "presetBestTime": 1380,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 3832.5926847231985,
+          "globalBestTime": 2,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "ADD_2,1,1",
+            "expression": [
+              "5",
+              "+",
+              "12",
+              "+",
+              "3"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 5575,
+              "presetAvgTime": 3815.6158192090375,
+              "presetBestTime": 398,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 9883,
+              "presetAvgTime": 2260.875,
+              "presetBestTime": 1342,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 3459.896207115732,
+          "globalBestTime": 2,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "MULT_1,1",
+            "expression": [
+              "6",
+              "×",
+              "5"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 1584,
+              "presetAvgTime": 2521.145363408523,
+              "presetBestTime": 102,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 1554,
+              "presetAvgTime": 1289.6666666666667,
+              "presetBestTime": 824,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 1994.7314462747108,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "ADD_2,1,1",
+            "expression": [
+              "6",
+              "+",
+              "5",
+              "+",
+              "33"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 4097,
+              "presetAvgTime": 3815.6158192090375,
+              "presetBestTime": 398,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 4074,
+              "presetAvgTime": 2260.875,
+              "presetBestTime": 1342,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 3459.896207115732,
+          "globalBestTime": 2,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "DIV_2,1",
+            "expression": [
+              "20",
+              "÷",
+              "5"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 1772,
+              "presetAvgTime": 2327.6798941798943,
+              "presetBestTime": 101,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 1420,
+              "presetAvgTime": 1021.1111111111111,
+              "presetBestTime": 676,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 1971.4803205110725,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "ADD_2,1,1",
+            "expression": [
+              "5",
+              "+",
+              "4",
+              "+",
+              "23"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 3174,
+              "presetAvgTime": 3815.6158192090375,
+              "presetBestTime": 398,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 12123,
+              "presetAvgTime": 2260.875,
+              "presetBestTime": 1342,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 3459.896207115732,
+          "globalBestTime": 2,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "ADD_2,1,1",
+            "expression": [
+              "33",
+              "+",
+              "3",
+              "+",
+              "3"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 1978,
+              "presetAvgTime": 3815.6158192090375,
+              "presetBestTime": 398,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 1999,
+              "presetAvgTime": 2260.875,
+              "presetBestTime": 1342,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 3459.896207115732,
+          "globalBestTime": 2,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "ADD_2,1,1",
+            "expression": [
+              "6",
+              "+",
+              "20",
+              "+",
+              "3"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 3476,
+              "presetAvgTime": 3815.6158192090375,
+              "presetBestTime": 398,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 2697,
+              "presetAvgTime": 2260.875,
+              "presetBestTime": 1342,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 3459.896207115732,
+          "globalBestTime": 2,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "ADD_2,2",
+            "expression": [
+              "33",
+              "+",
+              "55"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 1990,
+              "presetAvgTime": 4853.9316546762575,
+              "presetBestTime": 284,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 3886,
+              "presetAvgTime": 2723.222222222222,
+              "presetBestTime": 1500,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 3330.2376938996636,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "ADD_2,2",
+            "expression": [
+              "45",
+              "+",
+              "63"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 2733,
+              "presetAvgTime": 4853.9316546762575,
+              "presetBestTime": 284,
+              "__typename": "UserAvgTime"
+            },
+            {
+              "userId": "686630a7d4fca44d79602329",
+              "questionAvgTime": 5823,
+              "presetAvgTime": 2723.222222222222,
+              "presetBestTime": 1500,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 3330.2376938996636,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "MULT_1,1",
+            "expression": [
+              "6",
+              "×",
+              "8"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 1158,
+              "presetAvgTime": 2521.145363408523,
+              "presetBestTime": 102,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 1994.7314462747108,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "ADD_2,2",
+            "expression": [
+              "43",
+              "+",
+              "46"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 2522,
+              "presetAvgTime": 4853.9316546762575,
+              "presetBestTime": 284,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 3330.2376938996636,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "MULT_1,1",
+            "expression": [
+              "5",
+              "×",
+              "6"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 1199,
+              "presetAvgTime": 2521.145363408523,
+              "presetBestTime": 102,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 1994.7314462747108,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "DIV_2,1",
+            "expression": [
+              "21",
+              "÷",
+              "7"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 1151,
+              "presetAvgTime": 2327.6798941798943,
+              "presetBestTime": 101,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 1971.4803205110725,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "MULT_1,1",
+            "expression": [
+              "5",
+              "×",
+              "8"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 1054,
+              "presetAvgTime": 2521.145363408523,
+              "presetBestTime": 102,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 1994.7314462747108,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "DIV_2,1",
+            "expression": [
+              "64",
+              "÷",
+              "8"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 4242,
+              "presetAvgTime": 2327.6798941798943,
+              "presetBestTime": 101,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 1971.4803205110725,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "MULT_1,1",
+            "expression": [
+              "3",
+              "×",
+              "8"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 1214,
+              "presetAvgTime": 2521.145363408523,
+              "presetBestTime": 102,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 1994.7314462747108,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "MULT_1,1",
+            "expression": [
+              "7",
+              "×",
+              "6"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [
+            {
+              "userId": "688125ec1813fb92114be210",
+              "questionAvgTime": 5230,
+              "presetAvgTime": 2521.145363408523,
+              "presetBestTime": 102,
+              "__typename": "UserAvgTime"
+            }
+          ],
+          "globalAvgTime": 1994.7314462747108,
+          "globalBestTime": 1,
+          "__typename": "GameQuestionAnalysis"
+        },
+        {
+          "question": {
+            "presetIdentifier": "ADDSUB_2,2,2",
+            "expression": [
+              "66",
+              "-",
+              "35",
+              "+",
+              "35"
+            ],
+            "__typename": "Question"
+          },
+          "avgTimes": [],
+          "globalAvgTime": 4435.103059725163,
+          "globalBestTime": 2,
+          "__typename": "GameQuestionAnalysis"
+        }
+      ],
+      "__typename": "GameDetailedAnalysis"
+    }
+  }
+}
